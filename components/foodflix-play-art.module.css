@@ -1,0 +1,19 @@
+.art { position: absolute; inset: 0; overflow: hidden; background: #0b0c0f; container-type: inline-size; }
+.terrain { object-fit: cover; object-position: center; opacity: .6; }
+.shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,10,14,.96), rgba(8,10,14,.5) 55%, rgba(8,10,14,.15)), linear-gradient(0deg, #101014, transparent 45%); }
+.title { position: absolute; inset: 15% auto auto 6%; display: flex; flex-direction: column; z-index: 1; }
+.eyebrow { font: 500 clamp(8px, 1.7cqw, 11px) 'Share Tech Mono', monospace; letter-spacing: .18em; text-transform: uppercase; color: #e0c794; margin-bottom: 12px; }
+.name { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(24px, 7cqw, 46px); line-height: .97; letter-spacing: .055em; text-transform: uppercase; color: #f2c365; text-shadow: 0 2px 20px #000; }
+.subtitle { font: 600 clamp(8px, 1.8cqw, 12px) 'Barlow', sans-serif; letter-spacing: .5em; text-transform: uppercase; color: #e0c794; margin-top: 10px; }
+.caption { color: #f0e7d5; font: italic clamp(10px, 2.3cqw, 15px) Georgia, serif; margin-top: 16px; }
+.caravan { position: absolute; right: 6%; top: 17%; width: 37%; display: grid; grid-template-columns: 1fr 1fr; gap: 7px; transform: rotate(-5deg); }
+.portrait { position: relative; aspect-ratio: 1; border: 1px solid #947747; border-radius: 50%; overflow: hidden; box-shadow: 0 8px 20px #0008; }
+.portrait img { object-fit: cover; }
+.route { position: absolute; bottom: 7%; left: 6%; color: #cbb789; font: 400 clamp(8px, 1.6cqw, 10px) 'Share Tech Mono', monospace; text-transform: uppercase; letter-spacing: .12em; }
+@container (max-width: 380px) {
+  .title { top: 12%; }
+  .eyebrow { margin-bottom: 7px; }
+  .subtitle { margin-top: 7px; }
+  .caption { margin-top: 9px; }
+  .caravan { top: 20%; right: 5%; width: 34%; gap: 4px; }
+}

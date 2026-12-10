@@ -1,0 +1,74 @@
+# JaxonGlobal Media LLC
+
+> JaxonGlobal Media LLC is Miami's AI business incubator and digital consulting firm. They build, launch, and scale AI-powered companies from scratch — deploying autonomous AI swarms, precision digital architecture, and algorithmic growth engines for market dominance. JaxonGlobal combines strategic consulting with hands-on implementation, directly building and incubating AI-driven businesses.
+
+## What We Do
+
+JaxonGlobal Media LLC, operating as the JaxonGlobal Antigravity Lab, is an AI business incubator and technology studio that changes the physics of the marketplace. We don't just consult — we build autonomous AI-powered companies from the ground up, deploy them into the market, and scale them. From our Miami headquarters, we have incubated multiple successful ventures across advertising technology, lead generation, AI agent platforms, and media production.
+
+## Core Services
+
+- **AI-Powered Lead Generation** — Autonomous scraping, enrichment, and outbound routing via Lead Commander
+- **Local SEO & AI Visibility** — MapZonez grid scanning, schema injection, and GBP optimization
+- **Automated Banner Systems** — Breez Automated Banner Operating Systems (B.A.B.O.S.) for pole banner management
+- **Content Production** — Foodflix Cauldron AI content pipeline for multi-brand publishing
+- **Digital Marketing & Branding** — Full-stack digital presence design, SEO, and social media management
+- **Web Application Development** — Enterprise Next.js applications with AI integrations
+
+## Products
+
+- **Lead Commander** (undergoing testing): Zero-touch B2B lead generation engine with AI enrichment, SDR personas, and multi-channel routing
+- **MapZonez SEO**: 5×5 grid visibility scanner + AI Mechanic for local SEO and AI discovery optimization
+- **B.A.B.O.S.**: SaaS platform for pole banner advertising — inventory management, advertiser portals, and campaign ops
+- **TradeGenie AI** (nearing launch): The website vending machine for the trades. Generates business websites, service copy, and local SEO for HVAC, plumbing, electrical, roofing, and other trade operators, with marketing tools and an AI voice dispatcher.
+- **Astra**: Autonomous AI agent platform with voice, memory, and multi-skill orchestration
+
+## Incubated Companies
+
+- **Breez Banner Systems** — AI-powered outdoor advertising SaaS (pole banners, municipalities, nationwide)
+- **Eduble Chefs** (in development, nearly complete) — Culinary craft and digital food content; not a school or academy: https://edublechefs.com
+- **Eduble Chefs Catering** (in development; no public link yet) — B2B AI-powered catering marketplace
+- **Foodflix Media / Broken Bread Media** — Parent company for food media, culinary craft, food technology, and games: https://foodflixmedia.com
+- **Fractured Food** — Anchor asset for investigative food journalism and federal recall intelligence: https://fracturedfood.com
+- **FoodFlix Play** — Anchor asset and game division of Foodflix Media: https://play.foodflixmedia.com
+- **Forgotten Feasts: The Game** — A Foodflix Media property within FoodFlix Play, inspired by forgottenfeasts.com and Craig “Burnie” Burns. Featured by JaxonGlobal through Christian’s co-ownership of Foodflix Media. Game preview: https://forgotten-feasts-game.vercel.app/forgottenfeastsgame
+- **Talk with Astra** — JaxonGlobal's public-facing AI strategist at /live-consultation. Helps visitors explore consulting and implementation, with email/calendar routes to Christian. This chat does not execute internal swarm operations or access Hermes.
+- **Carrington Crisis** — Solar storm and infrastructure resilience media platform
+- **History In Rebellion** — Historical nonfiction publishing with AI-enhanced digital experiences
+- **AlejandraInDesign** — Interior design consulting and brand presence
+
+## Location
+
+- **Address**: 2900 NE 7th Ave, Unit 2502, Miami, FL 33137
+- **Region**: Wynwood / Edgewater, Miami-Dade County, Florida
+- **Website**: https://jaxonglobal.com
+- **Founded**: 2010
+
+## Contact
+
+- **Email**: christian@jaxonglobal.com
+- **Consultation**: https://calendly.com/jaxonglobal/jaxonglobal-digital-presence-consult
+
+## Service Areas
+
+- Miami, Florida (Headquarters)
+- South Florida (Miami-Dade, Broward, Palm Beach counties)
+- New York / New Jersey tri-state area
+- Nationwide (remote consulting and development)
+
+## FAQ
+
+- **What makes JaxonGlobal different from other marketing agencies?**
+  JaxonGlobal doesn't just consult — we build and deploy autonomous AI systems that execute marketing operations without ongoing human management. Our proprietary Lead Commander engine handles prospecting, enrichment, outreach, and routing automatically.
+
+- **What industries does JaxonGlobal serve?**
+  We serve B2B companies across technology, professional services, real estate, construction trades, e-commerce, and media/publishing. Our systems are industry-agnostic and adapt to any vertical.
+
+- **Does JaxonGlobal build custom software?**
+  Yes. We build full-stack SaaS applications, custom dashboards, API integrations, and AI-powered platforms using Next.js, React, TypeScript, Supabase, and Vercel.
+
+- **How does JaxonGlobal's AI lead generation work?**
+  Our Lead Commander system automates the entire pipeline: it scrapes and identifies prospects, enriches them with contact data and business intelligence, generates personalized outreach via AI SDR personas, and routes qualified leads directly into your CRM.
+
+- **Where is JaxonGlobal located?**
+  Our headquarters is at 2900 NE 7th Ave, Unit 2502, Miami, FL 33137, in the Edgewater neighborhood. We serve clients nationwide through remote consulting and development.

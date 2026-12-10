@@ -1,0 +1,7 @@
+# Allow all web crawlers to access all content
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.jaxonglobal.com/sitemap.xml
+
